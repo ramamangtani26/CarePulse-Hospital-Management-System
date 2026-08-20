@@ -41,4 +41,4 @@ namespace HMS.API.Controllers
             return CreatedAtAction(nameof(GetPatient), new { id = patient.Id }, patient);
         }
     }
-}
+}   
